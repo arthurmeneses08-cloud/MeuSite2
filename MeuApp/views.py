@@ -8,7 +8,7 @@ def home(request):
         'name': 'Arthur',
         'sobrenome': 'Meneses'
     }
-
+  
     # o segundo parâmetro é o nome do template que quero renderizar
     return render(request, 'home.html', context)
 
